@@ -1,4 +1,15 @@
-FinTech — here to help businesses turn financial data into clarity and automate the boring stuff.
+**Finance & Business Intelligence professional** — I turn financial data into clear reporting, reliable forecasts and automated processes that support better business decisions.
+
+### Areas of expertise
+| Area | Focus |
+|---|---|
+| 📑 **Financial Reporting** | Management accounts, P&L, balance sheet and KPI reporting |
+| 🎯 **Financial Planning & Analysis (FP&A)** | Budgets, variance analysis and performance tracking |
+| 📊 **Financial Analysis & Business Intelligence** | Interactive Power BI dashboards that make the numbers easy to read |
+| ⚙️ **Financial Process Automation** | Automating reconciliations, payments and recurring finance workflows |
+| 🔍 **Financial Data Analytics** | Cleaning, modelling and analysing finance and operational data with SQL, Python and Excel |
+| 📈 **Financial Modelling & Forecasting** | Driver-based models, forecasts and scenario analysis |
+| 🧭 **Data-Driven Decision Making** | Turning analysis into clear insight and recommendations for management |
 
 
 - 📊 Build dashboards that make financial data actually make sense
@@ -25,6 +36,6 @@ FinTech — here to help businesses turn financial data into clarity and automat
 Learning the FinTech space inside out, and working toward becoming a Microsoft Fabric expert and data scientist.
 
 ### Let's talk
-📫 [[Shahab Shoukat](shahab_shoukat@outlook.com)] · 🔗 [[LinkedIn](https://www.linkedin.com/in/muhammad-shahab-shoukat-afa-54699a198/)]
+📫 [Email](mailto:shahab_shoukat@outlook.com) · 🔗 [LinkedIn](https://www.linkedin.com/in/muhammad-shahab-shoukat-afa-54699a198/)
 
-Open to collabs in FinTech, dashboards, and finance automation ⭐
+Open to collabs in financial reporting, FP&A, BI dashboards and finance automation ⭐
